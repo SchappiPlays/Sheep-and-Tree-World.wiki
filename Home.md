@@ -10,8 +10,9 @@
 - **Magic system** — 6 spell slots per staff, mana, shield barriers, and unlockable spells
 - **5 boss fights** — each with unique mechanics and loot
 - **Dragon taming** — hatch eggs, raise baby dragons, ride and fly them
+- **Day/night cycle** — with shooting stars, star fragments, and mana crystals
 - **Multiple biomes** — grass, snow, desert, scorched lands, enchanted forest, ancient forest
-- **Villages & NPCs** — trade, hire followers, explore ruins
+- **Villages & NPCs** — talk to villagers for tips and lore
 - **Multiplayer** — play with friends via the server system
 
 ## Controls
@@ -22,7 +23,7 @@
 | Space | Jump |
 | Shift | Sprint |
 | Left Click | Mine / Attack / Use item |
-| Right Click | Place block / Shield |
+| Right Click | Place block / Shield / Talk to villager |
 | I | Inventory |
 | M | Map |
 | 1-9 | Hotbar slots |
@@ -37,3 +38,5 @@
 - [Bosses](Bosses)
 - [Structures](Structures)
 - [Staffs & Magic](Staffs-and-Magic)
+- [Day/Night & Shooting Stars](Day-Night)
+- [Ores & Materials](Ores-and-Materials)
