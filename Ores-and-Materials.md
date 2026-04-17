@@ -27,7 +27,7 @@ Ores are found underground at varying depths. Deeper ores are rarer and more val
 | Gold | Same as Stone | 5 | Same as Stone |
 | Steel | Fast | 8 | Same as Iron |
 | Diamond | Fast | 8 | Everything |
-| Dragonsteel | Fastest | 12 | Everything |
+| Dragonsteel | Fastest | Damage Varies. Base of 5. | Everything |
 
 Copper tools are 15% faster than stone tools at the same tier. They bridge the gap between stone and iron.
 
