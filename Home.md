@@ -27,12 +27,13 @@
 | I | Inventory |
 | M | Map |
 | 1-9 | Hotbar slots |
-| Shift+1-6 | Switch spell slot (when holding staff) |
+| Shift+1-9 | Switch spell slot (when holding staff) |
 | E | Interact |
-| Q | Cycle seeds (near farm plot) |
 | P | Toggle HUD |
 | Escape | Pause menu |
-
+|F|toggle dragon mode|
+|hold f|open menu for dragons|
+|G|switch between placing/mining 1 block and 2x2x2 blocks|
 ## Pages
 
 - [Bosses](Bosses)
