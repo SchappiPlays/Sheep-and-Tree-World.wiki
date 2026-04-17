@@ -18,16 +18,21 @@ Ores are found underground at varying depths. Deeper ores are rarer and more val
 
 ## Tool Tiers
 
-| Tier | Pickaxe Speed | Sword Damage | Can Mine |
-|------|--------------|-------------|----------|
-| Wood | Slowest | 4 | Coal, Copper, Iron |
-| Stone | Slow | 5 | + Gold |
-| Copper | Slightly faster than Stone | 5.5 | Same as Stone |
-| Iron | Fast | 6 | + Diamond, Gems |
-| Gold | Same as Stone | 5 | Same as Stone |
-| Steel | Fast | 8 | Same as Iron |
-| Diamond | Fast | 8 | Everything |
-| Dragonsteel | Fastest | Damage Varies. Base of 5. | Everything |
+| Tier | Pickaxe Speed | Sword Damage | Battleaxe Damage | Can Mine |
+|------|--------------|-------------|-----------------|----------|
+| Wood | Slowest | 3 | 4 | Coal, Copper, Iron |
+| Stone | Slow | 4 | 6 | + Gold |
+| Copper | Slightly faster than Stone | 5 | 7 | Same as Stone |
+| Iron | Fast | 6 | 9 | + Diamond, Gems |
+| Gold | Same as Stone | 5 | 7 | Same as Stone |
+| Steel | Fast | 8 | 12 | Same as Iron |
+| Diamond | Fast | 8 | 12 | Everything |
+| Dragonsteel | Fastest | 5 + scaling* | 8 + scaling* | Everything |
+| Damaged Dragonsteel | — | 5 (flat) | 5 (flat) | — |
+
+*Dragonsteel scaling: base + player level + (dragons owned x 3) + gate bosses killed
+
+Battleaxes deal 50% more damage than swords of the same tier (except dragonsteel, which uses a higher base instead). Battleaxes swing 40% slower.
 
 Copper tools are 15% faster than stone tools at the same tier. They bridge the gap between stone and iron.
 
