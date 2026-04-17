@@ -7,7 +7,7 @@
 - **Voxel building & mining** — place and break blocks, dig underground, build structures
 - **Crafting system** — workbench, anvil, furnace, blast furnace with hundreds of recipes
 - **Custom weapon forging** — design your own swords and staffs at the anvil
-- **Magic system** — 6 spell slots per staff, mana, shield barriers, and unlockable spells
+- **Magic system** — 9 spell slots per staff, mana, shield barriers, and unlockable spells
 - **5 boss fights** — each with unique mechanics and loot
 - **Dragon taming** — hatch eggs, raise baby dragons, ride and fly them
 - **Day/night cycle** — with shooting stars, star fragments, and mana crystals
